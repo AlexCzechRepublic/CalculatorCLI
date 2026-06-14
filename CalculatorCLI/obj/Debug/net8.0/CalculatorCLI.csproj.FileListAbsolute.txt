@@ -1,0 +1,14 @@
+C:\Users\Alex1\Desktop\GitHub\CalculatorCLI\CalculatorCLI\bin\Debug\net8.0\CalculatorCLI.exe
+C:\Users\Alex1\Desktop\GitHub\CalculatorCLI\CalculatorCLI\bin\Debug\net8.0\CalculatorCLI.deps.json
+C:\Users\Alex1\Desktop\GitHub\CalculatorCLI\CalculatorCLI\bin\Debug\net8.0\CalculatorCLI.runtimeconfig.json
+C:\Users\Alex1\Desktop\GitHub\CalculatorCLI\CalculatorCLI\bin\Debug\net8.0\CalculatorCLI.dll
+C:\Users\Alex1\Desktop\GitHub\CalculatorCLI\CalculatorCLI\bin\Debug\net8.0\CalculatorCLI.pdb
+C:\Users\Alex1\Desktop\GitHub\CalculatorCLI\CalculatorCLI\obj\Debug\net8.0\CalculatorCLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alex1\Desktop\GitHub\CalculatorCLI\CalculatorCLI\obj\Debug\net8.0\CalculatorCLI.AssemblyInfoInputs.cache
+C:\Users\Alex1\Desktop\GitHub\CalculatorCLI\CalculatorCLI\obj\Debug\net8.0\CalculatorCLI.AssemblyInfo.cs
+C:\Users\Alex1\Desktop\GitHub\CalculatorCLI\CalculatorCLI\obj\Debug\net8.0\CalculatorCLI.csproj.CoreCompileInputs.cache
+C:\Users\Alex1\Desktop\GitHub\CalculatorCLI\CalculatorCLI\obj\Debug\net8.0\CalculatorCLI.dll
+C:\Users\Alex1\Desktop\GitHub\CalculatorCLI\CalculatorCLI\obj\Debug\net8.0\refint\CalculatorCLI.dll
+C:\Users\Alex1\Desktop\GitHub\CalculatorCLI\CalculatorCLI\obj\Debug\net8.0\CalculatorCLI.pdb
+C:\Users\Alex1\Desktop\GitHub\CalculatorCLI\CalculatorCLI\obj\Debug\net8.0\CalculatorCLI.genruntimeconfig.cache
+C:\Users\Alex1\Desktop\GitHub\CalculatorCLI\CalculatorCLI\obj\Debug\net8.0\ref\CalculatorCLI.dll
